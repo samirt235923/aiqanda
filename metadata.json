@@ -1,0 +1,7 @@
+{
+  "name": "PDFMaster - 50+ Professional PDF Tools",
+  "description": "A comprehensive suite of 50+ free online PDF tools to merge, split, compress, convert, and edit PDF files with ease. Secure, fast, and works in your browser.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
